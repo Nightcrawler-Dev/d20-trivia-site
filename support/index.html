@@ -6,65 +6,74 @@
   <meta name="description" content="Support for the D20 Trivia app by Dead Channel Studio.">
   <meta name="theme-color" content="#14110E">
   <title>Support — D20 Trivia</title>
-  <style>
-    :root { --bg:#14110E; --panel:#1D1813; --gold:#D4AF37; --gold-soft:#B8962E; --text:#E8DCC4; --muted:#B3A58C; --line:#3A3024; }
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-    body { margin:0; background:var(--bg); color:var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif; font-size:17px; line-height:1.65; }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 56px; }
-    header.site { text-align:center; padding: 18px 0 22px; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
-    .die { display:inline-block; width:56px; height:56px; line-height:56px; border:2px solid var(--gold); border-radius:12px; transform: rotate(45deg); margin: 10px 0 18px; }
-    .die span { display:inline-block; transform: rotate(-45deg); color:var(--gold); font-weight:700; font-size:18px; font-family: Georgia, serif; }
-    h1 { font-family: Georgia, "Times New Roman", serif; color: var(--gold); font-size: 2rem; letter-spacing: .04em; margin: 6px 0 4px; }
-    h2 { font-family: Georgia, "Times New Roman", serif; color: var(--gold); font-size: 1.25rem; margin: 30px 0 8px; }
-    .studio { color: var(--muted); font-size: .95rem; letter-spacing: .08em; text-transform: uppercase; }
-    a { color: var(--gold); }
-    a:hover, a:focus { color: #F0D27A; }
-    .meta { color: var(--muted); font-size: .95rem; }
-    .cards { display:flex; flex-wrap:wrap; gap:14px; justify-content:center; margin-top: 26px; }
-    .card { flex: 1 1 220px; display:block; text-decoration:none; background: var(--panel); border:1px solid var(--gold-soft); border-radius: 12px; padding: 20px; text-align:center; }
-    .card strong { display:block; color: var(--gold); font-family: Georgia, serif; font-size: 1.2rem; margin-bottom: 4px; }
-    .card span { color: var(--muted); font-size: .95rem; }
-    .note { background: var(--panel); border-left: 3px solid var(--gold-soft); padding: 12px 16px; border-radius: 6px; font-size: .95rem; color: var(--muted); }
-    dt { color: var(--gold); font-weight: 600; margin-top: 18px; }
-    dd { margin: 4px 0 0 0; }
-    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; text-align:center; }
-    footer a { margin: 0 8px; }
-  </style>
+  <link rel="icon" href="../assets/cat_combat-rules.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/cat_combat-rules.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <div class="wrap">
-    <header class="site">
-      <div class="die" aria-hidden="true"><span>D20</span></div>
-      <h1>D20 Trivia</h1>
-      <div class="studio">Dead Channel Studio</div>
-    </header>
-    <main>
-      <h2 style="margin-top:0; text-align:center; font-size:1.5rem">Support</h2>
-      <p style="text-align:center">Need help with D20 Trivia? Email us at<br><a href="mailto:Rogers560@gmail.com"><strong>Rogers560@gmail.com</strong></a></p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="page-hero">
+    <div class="page-hero-media" aria-hidden="true"></div>
+    <div class="page-hero-scrim" aria-hidden="true"></div>
+    <div class="page-hero-inner">
+      <img class="page-badge" src="../assets/mode_vault.png" width="256" height="256" alt="">
+      <p class="eyebrow">D20 Trivia · Dead Channel Studio</p>
+      <h1>Support</h1>
+      <nav aria-label="Breadcrumb">
+        <ul class="crumbs">
+          <li><a href="../">Home</a></li>
+          <li class="sep" aria-hidden="true">·</li>
+          <li><a href="../privacy/">Privacy Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-      <h2>Frequently Asked Questions</h2>
-      <dl>
-        <dt>How do I restore my Remove Ads purchase on a new device?</dt>
-        <dd>Open <strong>Settings</strong> in D20 Trivia and tap <strong>Restore Purchases</strong>. Make sure you are signed in to the App Store with the same Apple Account you used to buy Remove Ads.</dd>
+  <main id="main" class="legal-main">
+    <div class="measure">
+      <section class="panel">
+        <p style="text-align:center">Need help with D20 Trivia? Email us at<br><a href="mailto:Rogers560@gmail.com"><strong>Rogers560@gmail.com</strong></a></p>
+      </section>
 
-        <dt>Where is my game progress saved?</dt>
-        <dd>Your progress (XP, level, hero, streaks, Dungeon Crawl runs, and settings) is stored only on your device. It does not sync to other devices, and uninstalling the app deletes it.</dd>
+      <section class="panel">
+        <h2>Frequently Asked Questions</h2>
+        <dl>
+          <dt>How do I restore my Remove Ads purchase on a new device?</dt>
+          <dd>Open <strong>Settings</strong> in D20 Trivia and tap <strong>Restore Purchases</strong>. Make sure you are signed in to the App Store with the same Apple Account you used to buy Remove Ads.</dd>
 
-        <dt>How do I report a rules question or a bug?</dt>
-        <dd>Email <a href="mailto:Rogers560@gmail.com">Rogers560@gmail.com</a> with the question text or a screenshot, and tell us which device you're using if it's a bug. We review every report.</dd>
-      </dl>
+          <dt>Where is my game progress saved?</dt>
+          <dd>Your progress (XP, level, hero, streaks, Dungeon Crawl runs, and settings) is stored only on your device. It does not sync to other devices, and uninstalling the app deletes it.</dd>
 
-      <h2>Privacy</h2>
-      <p>Read our <a href="../privacy/">Privacy Policy</a> to learn how D20 Trivia handles data, ads, and purchases.</p>
+          <dt>How do I report a rules question or a bug?</dt>
+          <dd>Email <a href="mailto:Rogers560@gmail.com">Rogers560@gmail.com</a> with the question text or a screenshot, and tell us which device you're using if it's a bug. We review every report.</dd>
+        </dl>
+      </section>
 
-      <h2>Attribution</h2>
-      <p class="note">This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>. D20 Trivia is unofficial and is not affiliated with or endorsed by Wizards of the Coast.</p>
-    </main>
-    <footer>
-      <a href="../">Home</a> · <a href="../privacy/">Privacy Policy</a> · <a href="../support/">Support</a>
+      <section class="panel">
+        <h2>Privacy</h2>
+        <p>Read our <a href="../privacy/">Privacy Policy</a> to learn how D20 Trivia handles data, ads, and purchases.</p>
+      </section>
+
+      <section class="panel">
+        <h2>Attribution</h2>
+        <p class="note">This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>. D20 Trivia is unofficial and is not affiliated with or endorsed by Wizards of the Coast.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Footer">
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy Policy</a>
+        <a href="../support/">Support</a>
+      </nav>
       <p>&copy; 2026 Scott Dean Rogers (Dead Channel Studio)</p>
-    </footer>
-  </div>
+      <p class="srd-notice">This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>. D20 Trivia is unofficial and is not affiliated with or endorsed by Wizards of the Coast.</p>
+    </div>
+  </footer>
 </body>
 </html>
