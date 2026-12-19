@@ -490,15 +490,15 @@ dd {
   margin: 8px 0 0;
 }
 
-.srd-notice {
-  max-width: 46rem;
+.site-footer .srd-notice {
+  max-width: var(--measure);
   margin: 14px auto 0;
   color: var(--muted);
   font-size: 0.86rem;
   line-height: 1.55;
 }
 
-.srd-notice a {
+.site-footer .srd-notice a {
   overflow-wrap: anywhere;
 }
 
