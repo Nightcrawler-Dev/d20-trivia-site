@@ -554,3 +554,91 @@ dd {
     transform: none;
   }
 }
+
+/* ---------- Site top bar with app logo ---------- */
+
+.site-topbar {
+  position: relative;
+  z-index: 10;
+  background: rgba(13, 14, 18, 0.92);
+  border-bottom: 1px solid var(--gold-line);
+}
+
+.site-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  min-height: 58px;
+  padding: 8px 0;
+  flex-wrap: wrap;
+}
+
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
+.site-brand img {
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.28);
+}
+
+.site-topbar nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+
+.site-topbar nav a {
+  color: var(--gold-bright);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.site-topbar nav a:hover,
+.site-topbar nav a:focus-visible {
+  text-decoration: underline;
+}
+
+.crest.app-logo {
+  border-radius: 22%;
+  object-fit: cover;
+  background: #0d0e12;
+  box-shadow:
+    0 0 0 2px var(--gold),
+    0 0 0 6px rgba(20, 17, 14, 0.92),
+    0 0 0 7px rgba(212, 175, 55, 0.45),
+    0 0 34px rgba(212, 175, 55, 0.32),
+    0 14px 30px rgba(0, 0, 0, 0.55);
+}
+
+.crest.app-logo {
+  width: 128px;
+  height: 128px;
+}
+
+@media (max-width: 720px) {
+  .crest.app-logo {
+    width: 108px;
+    height: 108px;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-topbar-inner {
+    justify-content: center;
+  }
+}
