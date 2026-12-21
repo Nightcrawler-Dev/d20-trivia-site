@@ -142,11 +142,6 @@ a:focus-visible {
   border-radius: 50%;
   object-fit: cover;
   background: #0c0a08;
-  box-shadow:
-    0 0 0 3px var(--gold),
-    0 0 0 7px rgba(20, 17, 14, 0.92),
-    0 0 0 9px rgba(212, 175, 55, 0.55),
-    0 12px 28px rgba(0, 0, 0, 0.55);
 }
 
 .crest {
@@ -157,6 +152,7 @@ a:focus-visible {
 .page-badge {
   width: 84px;
   height: 84px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
 }
 
 .eyebrow {
@@ -330,11 +326,7 @@ h2 {
   object-fit: cover;
   border-radius: 50%;
   background: #0c0a08;
-  box-shadow:
-    0 0 0 2px var(--gold),
-    0 0 0 5px rgba(20, 17, 14, 0.92),
-    0 0 0 7px rgba(212, 175, 55, 0.50),
-    0 10px 22px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.45);
 }
 
 .dest-card strong {
@@ -591,7 +583,6 @@ dd {
   width: 40px;
   height: 40px;
   border-radius: 9px;
-  border: 1px solid rgba(212, 175, 55, 0.55);
   box-shadow: 0 0 12px rgba(212, 175, 55, 0.28);
 }
 
@@ -618,9 +609,6 @@ dd {
   object-fit: cover;
   background: #0d0e12;
   box-shadow:
-    0 0 0 2px var(--gold),
-    0 0 0 6px rgba(20, 17, 14, 0.92),
-    0 0 0 7px rgba(212, 175, 55, 0.45),
     0 0 34px rgba(212, 175, 55, 0.32),
     0 14px 30px rgba(0, 0, 0, 0.55);
 }
