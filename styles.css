@@ -144,6 +144,12 @@ a:focus-visible {
   background: #0c0a08;
 }
 
+.crest.app-logo,
+.site-brand img {
+  animation: d20-emblem-spin 28s linear infinite;
+  transform-origin: center center;
+}
+
 .crest {
   width: 112px;
   height: 112px;
@@ -536,6 +542,11 @@ dd {
   }
 }
 
+@keyframes d20-emblem-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .dest-card {
     transition: none;
@@ -544,6 +555,13 @@ dd {
   .dest-card:hover,
   .dest-card:focus-visible {
     transform: none;
+  }
+
+  .crest.app-logo,
+  .site-brand img,
+  .srd-brand img,
+  .srd-hero img {
+    animation: none;
   }
 }
 
@@ -582,8 +600,9 @@ dd {
 .site-brand img {
   width: 40px;
   height: 40px;
-  border-radius: 9px;
-  box-shadow: 0 0 12px rgba(212, 175, 55, 0.28);
+  border-radius: 0;
+  background: transparent;
+  filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.28));
 }
 
 .site-topbar nav {
@@ -605,12 +624,12 @@ dd {
 }
 
 .crest.app-logo {
-  border-radius: 22%;
-  object-fit: cover;
-  background: #0d0e12;
-  box-shadow:
-    0 0 34px rgba(212, 175, 55, 0.32),
-    0 14px 30px rgba(0, 0, 0, 0.55);
+  border-radius: 0;
+  object-fit: contain;
+  background: transparent;
+  filter:
+    drop-shadow(0 0 18px rgba(212, 175, 55, 0.32))
+    drop-shadow(0 14px 18px rgba(0, 0, 0, 0.55));
 }
 
 .crest.app-logo {
