@@ -1,4 +1,16 @@
 /* D20 Trivia — SRD 5.2.1 Reference Viewer */
+@keyframes d20-emblem-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .srd-brand img,
+  .srd-hero img {
+    animation: none;
+  }
+}
+
 :root {
   --srd-bg: #0D0E12;
   --srd-card: #151822;
@@ -67,6 +79,8 @@ body.srd {
   box-shadow: none;
   filter: drop-shadow(0 0 6px rgba(212, 175, 55, 0.42));
   flex: none;
+  animation: d20-emblem-spin 28s linear infinite;
+  transform-origin: center center;
 }
 
 .srd-brand-text {
@@ -432,6 +446,8 @@ body.srd {
   background: transparent;
   box-shadow: none;
   filter: drop-shadow(0 0 16px rgba(212, 175, 55, 0.40));
+  animation: d20-emblem-spin 28s linear infinite;
+  transform-origin: center center;
 }
 
 .srd-hero h1 {
