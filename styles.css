@@ -141,6 +141,12 @@ a:focus-visible {
   margin: 0 auto 18px;
 }
 
+.crest.app-logo,
+.site-brand img {
+  animation: d20-emblem-spin 28s linear infinite;
+  transform-origin: center center;
+}
+
 .crest {
   width: 112px;
   height: 112px;
@@ -539,6 +545,11 @@ dd {
   }
 }
 
+@keyframes d20-emblem-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .dest-card {
     transition: none;
@@ -547,6 +558,13 @@ dd {
   .dest-card:hover,
   .dest-card:focus-visible {
     transform: none;
+  }
+
+  .crest.app-logo,
+  .site-brand img,
+  .srd-brand img,
+  .srd-hero img {
+    animation: none;
   }
 }
 
